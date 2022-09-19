@@ -1,4 +1,6 @@
 
+![ATM](https://user-images.githubusercontent.com/113225009/190983879-53be6a08-7edd-4cbc-a18e-a050913a1b90.jpg)
+
 ![Hospital](https://user-images.githubusercontent.com/113225009/190980422-494ef5db-ff6e-4c9a-a866-9329983a7e53.jpg)
 
 ![IRCTC Tickets](https://user-images.githubusercontent.com/113225009/190980630-7242ad40-1b2f-4b32-a586-a919b50554a8.jpg)
