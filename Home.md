@@ -1,7 +1,6 @@
 
-![Activity Diagram for voting Day2](https://user-images.githubusercontent.com/113225009/191219349-96c32a1f-1a7b-418f-89cb-20b15823f79c.jpg)
+![Activity Diagram for voting Day 2](https://user-images.githubusercontent.com/113225009/191220444-3a350023-f5f0-41e0-bad8-a6616997875f.jpg)
 
-![Activity Diagram for library Day 2](https://user-images.githubusercontent.com/113225009/191218187-29d05bae-0164-40c2-9532-791994fa5a6e.jpg)
 
 ![Library Day2](https://user-images.githubusercontent.com/113225009/191214426-cc02688f-afda-4b85-a47a-3699a39c9170.jpg)
 
