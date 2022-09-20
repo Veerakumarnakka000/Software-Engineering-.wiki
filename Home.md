@@ -1,7 +1,9 @@
 
+![Online shopping Day 2](https://user-images.githubusercontent.com/113225009/191213182-78ec2cac-c50c-4cab-b335-e9cac58f1f2a.jpg)
+
 ![Online Airline Reservation Day 2](https://user-images.githubusercontent.com/113225009/191197740-bdc03257-78b7-4b29-9b22-8af8d259e0f2.jpg)
 
-![Online Voting Day ](https://user-images.githubusercontent.com/113225009/191182304-7b0e7832-b6c0-4111-b740-4edfce60f99a.jpg)
+![Online Voting Day2 ](https://user-images.githubusercontent.com/113225009/191182304-7b0e7832-b6c0-4111-b740-4edfce60f99a.jpg)
 
 ![ATM](https://user-images.githubusercontent.com/113225009/190983879-53be6a08-7edd-4cbc-a18e-a050913a1b90.jpg)
 
