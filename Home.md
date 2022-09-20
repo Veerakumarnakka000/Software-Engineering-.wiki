@@ -1,4 +1,6 @@
 
+![Online Voting Day ](https://user-images.githubusercontent.com/113225009/191182304-7b0e7832-b6c0-4111-b740-4edfce60f99a.jpg)
+
 ![ATM](https://user-images.githubusercontent.com/113225009/190983879-53be6a08-7edd-4cbc-a18e-a050913a1b90.jpg)
 
 ![Hospital](https://user-images.githubusercontent.com/113225009/190980422-494ef5db-ff6e-4c9a-a866-9329983a7e53.jpg)
