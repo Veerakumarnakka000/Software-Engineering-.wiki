@@ -1,4 +1,6 @@
 
+![Prime number Raptor day4](https://user-images.githubusercontent.com/113225009/191706266-2692a1da-8c72-4591-a6f4-0b3c4df0bd1e.jpg)
+
 ![Fibonacci series raptor day 4](https://user-images.githubusercontent.com/113225009/191700990-26a724c4-6fb3-4c7f-85cb-b389898d25cb.jpg)
 
 ![Length of string raptor day 4](https://user-images.githubusercontent.com/113225009/191700833-3c60da86-8015-400a-a5d2-1a9886678281.jpg)
