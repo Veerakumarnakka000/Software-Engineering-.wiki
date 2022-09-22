@@ -1,4 +1,6 @@
 
+![Complexity of graph Raptor Day4](https://user-images.githubusercontent.com/113225009/191688182-2ef70bd5-b16d-4fb3-a9c7-2b9bba6099c2.jpg)
+
 ![Palindrome Raptor Day4](https://user-images.githubusercontent.com/113225009/191687555-a4ed88d9-ca97-41b1-a0dd-0405ba7d2033.jpg)
 
 ![Library Activity Day3](https://user-images.githubusercontent.com/113225009/191429998-73830855-3109-42f0-9ff6-7a0741efd27f.jpg)
