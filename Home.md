@@ -1,4 +1,6 @@
 
+![Fibonacci series raptor day 4](https://user-images.githubusercontent.com/113225009/191700990-26a724c4-6fb3-4c7f-85cb-b389898d25cb.jpg)
+
 ![Length of string raptor day 4](https://user-images.githubusercontent.com/113225009/191700833-3c60da86-8015-400a-a5d2-1a9886678281.jpg)
 
 ![Largest of Three Raptor Day4](https://user-images.githubusercontent.com/113225009/191690020-5bf85295-8465-4506-bc48-37dfcbb11014.jpg)
